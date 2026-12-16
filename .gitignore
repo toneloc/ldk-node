@@ -39,3 +39,9 @@ swift.swiftdoc
 /bindings/python/src/ldk_node/libldk_node.dylib
 /bindings/python/__pycache__/
 /bindings/python/src/ldk_node/__pycache__/
+
+# Stable Channels release build outputs and local Android SDK configuration.
+/target-android/
+/ldk-node-android-*.aar
+bindings/kotlin/ldk-node-android/local.properties
+/.build/

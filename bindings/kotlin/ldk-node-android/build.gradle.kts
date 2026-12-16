@@ -1,18 +1,4 @@
-buildscript {
-    repositories {
-        google()
-        mavenCentral()
-    }
-    dependencies {
-        classpath("com.android.tools.build:gradle:7.1.2")
-    }
-}
-
 plugins {
+    id("com.android.library") version "8.9.1" apply false
+    id("org.jetbrains.kotlin.android") version "2.1.0" apply false
 }
-
-// library version is defined in gradle.properties
-val libraryVersion: String by project
-
-group = "org.lightningdevkit"
-version = libraryVersion

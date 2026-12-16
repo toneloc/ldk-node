@@ -2,17 +2,23 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CFBundleExecutable</key>
+	<string>LDKNodeFFI</string>
 	<key>CFBundleIdentifier</key>
 	<string>org.lightningdevkit.LDKNodeFFI</string>
 	<key>CFBundleName</key>
 	<string>LDKNodeFFI</string>
-	<key>CFBundleVersion</key>
-	<string>0.3.0</string>
+	<key>CFBundlePackageType</key>
+	<string>FMWK</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.3.0</string>
-	<key>CFBundleExecutable</key>
-	<string>LDKNodeFFI</string>
+	<string>0.8.0</string>
+	<key>CFBundleSupportedPlatforms</key>
+	<array>
+		<string>iPhoneSimulator</string>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>0.8.0</string>
 	<key>MinimumOSVersion</key>
-	<string>15.0</string>
+	<string>17.0</string>
 </dict>
 </plist>

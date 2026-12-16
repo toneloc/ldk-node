@@ -1,16 +1,16 @@
-// swift-tools-version:5.5
+// swift-tools-version:5.9
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
-let tag = "v0.7.0"
-let checksum = "37e909987c285ddaaabf7caede58f0695491398acd4561987914996f4623a3c3"
-let url = "https://github.com/lightningdevkit/ldk-node/releases/download/\(tag)/LDKNodeFFI.xcframework.zip"
+let tag = "v0.8.0-rc.1-sc.1"
+let checksum = "90871231acdd72e7d58d299d8a36c2f7dad09da1b5732d1d54a13bd3304b07a3"
+let url = "https://github.com/toneloc/ldk-node/releases/download/\(tag)/LDKNodeFFI.xcframework.zip"
 
 let package = Package(
     name: "ldk-node",
     platforms: [
-        .iOS(.v15),
+        .iOS(.v17),
         .macOS(.v12),
     ],
     products: [
